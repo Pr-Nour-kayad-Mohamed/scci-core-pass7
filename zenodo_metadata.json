@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "SCCI-CORE : Vérification formelle ACSL/WP de imex_mac_v3.c (passe 7)",
+    "upload_type": "dataset",
+    "publication_date": "2026-11-28",
+    "creators": [
+      {
+        "name": "Kayad Mohamed, Nour",
+        "orcid": "0009-0002-1343-7599",
+        "affiliation": "MENFOP Djibouti"
+      }
+    ],
+    "description": "<p>Archive de dépôt pour la passe 7 de vérification formelle du fichier imex_mac_v3.c (annotations ACSL, plugin WP de Frama-C 33.0, modèle Typed+ref, Alt-Ergo 2.6.2 / Z3 4.8.12). Contient : code C annoté et sauvegardes d'étapes, sorties WP (laplacian/laplacian_aniso 50/50 ; lemmes 2/2 et 3/3 ; enforce_gauge 19/20), réserve de vérification documentée sur la postcondition gauge, manuscrit et figures.</p>",
+    "access_right": "open",
+    "license": "MIT",
+    "keywords": [
+      "formal verification",
+      "ACSL",
+      "Frama-C",
+      "WP",
+      "deductive verification",
+      "floating-point",
+      "SCCI"
+    ],
+    "related_identifiers": [],
+    "notes": "Réserve : la postcondition gauge de enforce_gauge (19/20) n'est pas prouvée formellement ; voir RESERVE_passe7.md dans l'archive."
+  }
+}
