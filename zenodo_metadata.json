@@ -1,28 +1,17 @@
 {
-  "metadata": {
-    "title": "SCCI-CORE : Vérification formelle ACSL/WP de imex_mac_v3.c (passe 7)",
-    "upload_type": "dataset",
-    "publication_date": "2026-11-28",
-    "creators": [
-      {
-        "name": "Kayad Mohamed, Nour",
-        "orcid": "0009-0002-1343-7599",
-        "affiliation": "MENFOP Djibouti"
-      }
-    ],
-    "description": "<p>Archive de dépôt pour la passe 7 de vérification formelle du fichier imex_mac_v3.c (annotations ACSL, plugin WP de Frama-C 33.0, modèle Typed+ref, Alt-Ergo 2.6.2 / Z3 4.8.12). Contient : code C annoté et sauvegardes d'étapes, sorties WP (laplacian/laplacian_aniso 50/50 ; lemmes 2/2 et 3/3 ; enforce_gauge 19/20), réserve de vérification documentée sur la postcondition gauge, manuscrit et figures.</p>",
-    "access_right": "open",
-    "license": "MIT",
-    "keywords": [
-      "formal verification",
-      "ACSL",
-      "Frama-C",
-      "WP",
-      "deductive verification",
-      "floating-point",
-      "SCCI"
-    ],
-    "related_identifiers": [],
-    "notes": "Réserve : la postcondition gauge de enforce_gauge (19/20) n'est pas prouvée formellement ; voir RESERVE_passe7.md dans l'archive."
-  }
+  "title": "SCCI-CORE — Passe 7 : Vérification formelle ACSL/WP du noyau IMEX-MAC 2D (Archive v1)",
+  "upload_type": "software",
+  "creators": [{
+    "name": "NOUR KAYAD, Mohamed",
+    "affiliation": "MENFOP, République de Djibouti",
+    "orcid": "0009-0002-1443-7599"
+  }],
+  "description": "Archive de la passe 7 de vérification formelle (ACSL/WP, Frama-C 33) du noyau IMEX-MAC 2D. Quatre contrats sur cinq sont pleinement prouvés (laplaciens, auxiliaires de multiplication, bornes de wrap) ; la postcondition gauge du contrat enforce_gauge reste partiellement prouvée (19/20, timeout sur ensures_gauge) et fait l'objet d'une réserve documentée. Les arrondis IEEE ne sont pas formalisés ; main n'est pas couvert. Enregistrement lié : validation numérique Section 6 (DOI 10.5281/zenodo.24562722).",
+  "related_identifiers": [{
+    "identifier": "10.5281/zenodo.24562722",
+    "relation": "isSupplementTo",
+    "resource_type": "dataset"
+  }],
+  "keywords": ["formal verification", "ACSL", "Frama-C", "WP", "IMEX-MAC", "SCCI"],
+  "license": "cc-by-4.0"
 }
