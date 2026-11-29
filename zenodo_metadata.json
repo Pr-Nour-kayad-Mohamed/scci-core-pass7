@@ -1,17 +1,29 @@
 {
-  "title": "SCCI-CORE — Passe 7 : Vérification formelle ACSL/WP du noyau IMEX-MAC 2D (Archive v1)",
+  "title": "SCCI-CORE — Passe 7 : Vérification formelle ACSL/WP du noyau IMEX-MAC 2D (Archive v2, renfort IEEE)",
   "upload_type": "software",
   "creators": [{
     "name": "NOUR KAYAD, Mohamed",
     "affiliation": "MENFOP, République de Djibouti",
     "orcid": "0009-0002-1443-7599"
   }],
-  "description": "Archive de la passe 7 de vérification formelle (ACSL/WP, Frama-C 33) du noyau IMEX-MAC 2D. Quatre contrats sur cinq sont pleinement prouvés (laplaciens, auxiliaires de multiplication, bornes de wrap) ; la postcondition gauge du contrat enforce_gauge reste partiellement prouvée (19/20, timeout sur ensures_gauge) et fait l'objet d'une réserve documentée. Les arrondis IEEE ne sont pas formalisés ; main n'est pas couvert. Enregistrement lié : validation numérique Section 6 (DOI 10.5281/zenodo.24562722).",
-  "related_identifiers": [{
-    "identifier": "10.5281/zenodo.24562722",
-    "relation": "isSupplementTo",
-    "resource_type": "dataset"
-  }],
-  "keywords": ["formal verification", "ACSL", "Frama-C", "WP", "IMEX-MAC", "SCCI"],
+  "description": "Archive v2 de la passe 7 de vérification formelle (ACSL/WP, Frama-C 33) du noyau IMEX-MAC 2D. Quatre contrats sur cinq sont pleinement prouvés (laplaciens, auxiliaires de multiplication, bornes de wrap) ; la postcondition gauge du contrat enforce_gauge reste partiellement prouvée (19/20, timeout sur ensures_gauge) et fait l'objet d'une réserve documentée. Les arrondis IEEE ne sont pas formalisés ; main n'est pas couvert. Renfort v2 : baseline 19/20 re-confirmée sous modèle Typed+ref+float (sémantique IEEE stricte) avec Alt-Ergo 2.6.2 + Gappa 1.4.1 ; cause racine de la réserve documentée. Enregistrements liés : validation numérique Section 6 (DOI 10.5281/zenodo.24562722) ; Théorie des opérateurs non hermitiens (DOI 10.5281/zenodo.23071035) ; EHK-SCCI Termux ARM64 v2 (DOI 10.5281/zenodo.23445141).",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24562722",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23071035",
+      "relation": "isSupplementTo",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23445141",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ],
+  "keywords": ["formal verification", "ACSL", "Frama-C", "WP", "IMEX-MAC", "SCCI", "IEEE 754", "Gappa"],
   "license": "cc-by-4.0"
 }

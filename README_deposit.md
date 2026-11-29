@@ -28,3 +28,23 @@ pas couverts par les résultats annoncés. L'avertissement `Missing RTE guards`
 persiste. Ces résultats établissent une vérification formelle partielle et
 documentée ; ils ne constituent ni une certification de sûreté, ni une
 validation industrielle.
+
+## Renfort IEEE (29-11-2026, v2 de l'archive)
+
+La baseline `enforce_gauge` 19/20 (modèle `Typed+ref`) a été re-confirmée à frais
+sous le modèle `Typed+ref+float` (sémantique IEEE 754 stricte), avec la combinaison
+de prouveurs Alt-Ergo 2.6.2 + Gappa 1.4.1 (chaque prouveur couvrant les buts de
+l'autre). Journaux joints : `essai_gauge_float_baseline.log`,
+`essai_gauge_gappa_baseline.log`, `essai_gauge_gappa_combine.log`. Ce renfort ne
+change pas la portée des affirmations : la postcondition `gauge` reste non prouvée
+formellement et les arrondis IEEE ne sont pas formalisés.
+
+## Cause racine de la réserve (piste passe 8)
+
+Le diagnostic du 29-11-2026 établit qu'aucun vocabulaire d'annotation d'erreur
+d'arrondi ACSL n'est opérationnel dans cette configuration (Frama-C 33 / WP) :
+`\exact`/`\round_error` non définis par WP ; `\model`/`\delta`/`\epsilon` rejetés
+par le parseur noyau ; `\round_float` génère des obligations non dischargeables
+même triviales (Gappa 1.4.1, Alt-Ergo 2.6.2 — voir `probe_round.c`,
+`probe_round2.c`). Toute reprise du chantier (passe 8) devra passer par des
+lemmes dédiés ou un outillage au-delà de WP.
