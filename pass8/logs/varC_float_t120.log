@@ -1,0 +1,16 @@
+[kernel] Parsing test_lemma.c (with preprocessing)
+[wp] Running WP plugin...
+[wp] Warning: Missing RTE guards
+[wp] 7 goals scheduled
+[wp] [Timeout] typed_lemma_round_div_bound (Alt-Ergo)
+[wp] [Timeout] typed_lemma_round_mul_bound (Alt-Ergo)
+[wp] [Timeout] typed_lemma_sterbenz (Qed 0.78ms) (Alt-Ergo)
+[wp] [Unknown] typed_lemma_sterbenz_neg (Gappa)
+[wp] [Unknown] typed_add_annotated_ensures (Qed 2ms) (Gappa)
+[wp] Proved goals:    6 / 11
+  Terminating:     2
+  Unreachable:     2
+  Qed:             0 (0.78ms-0.39ms-2ms)
+  Alt-Ergo :       2 (914ms-3.1s)
+  Timeout:         3
+  Unknown:         2

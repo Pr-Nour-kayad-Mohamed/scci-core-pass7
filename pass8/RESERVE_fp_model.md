@@ -18,3 +18,8 @@ l'objectif, pas une preuve.
   (2.4703282292062328e-324 >= 2^-1075). Les axiomes restent valides ;
   ils sont marginalement plus faibles que la formulation exacte.
 - Syntaxe prouveur : -wp-prover gappa (sans prefixe why3:), Frama-C 33.
+
+## Variantes A-D (30/11/2026)
+
+Aucune amelioration ; formulation originale conservee. Cause identifiee :
+arithmetique non lineaire intrinseque. Voir logs/PREUVE_EFFORT.md.
