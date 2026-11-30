@@ -23,3 +23,13 @@ l'objectif, pas une preuve.
 
 Aucune amelioration ; formulation originale conservee. Cause probable (non demontree) :
 arithmetique non lineaire intrinseque. Voir logs/PREUVE_EFFORT.md.
+
+## Runs WP enforce_gauge et diffusion (30/11/2026)
+
+- enforce_gauge : 19/20 buts prouves (Alt-Ergo 2.4.2). Timeout sur
+  ensures_gauge, resultat inchangé par rapport a la Passe 7.
+- diffusion implicit_diffusion_cg_aniso : 36/96 buts prouves
+  (35 Qed, 1 Alt-Ergo 2.4.2, 60 Timeout). Journal complet archive
+  dans logs/pass8_diffusion.log (md5 0b2cf31b52e66e4cee5b2169afb98f72).
+- Remarque : ces runs utilisent Alt-Ergo 2.4.2 ; les runs de lemmes
+  IEEE 754 (voir logs/PREUVE_EFFORT.md) ont utilise Alt-Ergo 2.6.5.
