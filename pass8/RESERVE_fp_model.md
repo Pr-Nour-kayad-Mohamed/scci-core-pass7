@@ -10,3 +10,11 @@ Simplification : le terme +ETA dans add/sub est valide mais lache
 
 Validation independante (H. Daye) : adequation des lemmes a
 l'objectif, pas une preuve.
+
+## Ajustement du 30/11/2026
+
+- IEEE754_EPS est defini exactement comme 1.0/9007199254740992.0 (= 2^-53).
+- IEEE754_ETA est une approximation decimale PAR EXCES de 2^-1075
+  (2.4703282292062328e-324 >= 2^-1075). Les axiomes restent valides ;
+  ils sont marginalement plus faibles que la formulation exacte.
+- Syntaxe prouveur : -wp-prover gappa (sans prefixe why3:), Frama-C 33.
