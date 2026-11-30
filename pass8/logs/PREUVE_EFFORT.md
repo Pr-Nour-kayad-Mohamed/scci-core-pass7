@@ -28,7 +28,7 @@ hors de sa table 2.4.x) ; dependance libgmp-dev pour la compilation.
   dependance circulaire evitee.
 - Var B (bornes linearisees) : 0 but gagne ; la non-linearite persiste.
 - Var C (modeles float puis Hoare+float) : 0 but gagne ; la surcouche
-  memoire n'est PAS le facteur limitant. Cause identifiee : arithmetique
+  memoire n'est PAS le facteur limitant. Cause probable (non demontree) : arithmetique
   non lineaire intrinseque des lemmes.
 - Var D (finitesse explicite des operandes) : REGRESSION, 2 buts prouves
   perdus. Hypotheses plus faibles = buts plus durs. Formulation originale

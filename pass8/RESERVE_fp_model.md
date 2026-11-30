@@ -21,5 +21,5 @@ l'objectif, pas une preuve.
 
 ## Variantes A-D (30/11/2026)
 
-Aucune amelioration ; formulation originale conservee. Cause identifiee :
+Aucune amelioration ; formulation originale conservee. Cause probable (non demontree) :
 arithmetique non lineaire intrinseque. Voir logs/PREUVE_EFFORT.md.
