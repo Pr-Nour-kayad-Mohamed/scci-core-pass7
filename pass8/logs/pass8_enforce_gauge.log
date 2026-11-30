@@ -1,0 +1,358 @@
+[kernel] Parsing imex_mac_v3.c (with preprocessing)
+[kernel:parser:decimal-float] imex_mac_v3.c:203: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Neither code nor explicit exits and terminates for function malloc,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:642: Warning: 
+  Neither code nor explicit exits and terminates for function free, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1414: Warning: 
+  Neither code nor explicit exits and terminates for function fabs, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1529: Warning: 
+  Neither code nor explicit exits and terminates for function sqrt, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/string.h:137: Warning: 
+  Neither code nor explicit exits and terminates for function memcpy,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:450: Warning: 
+  Neither code nor explicit exits and terminates for function cos, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:516: Warning: 
+  Neither code nor explicit exits and terminates for function sin, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1480: Warning: 
+  Neither code nor explicit exits and terminates for function pow, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdio.h:239: Warning: 
+  Neither code nor explicit exits and terminates for function printf_va_1,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdio.h:239: Warning: 
+  Neither code nor explicit exits and terminates for function printf_va_2,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdio.h:239: Warning: 
+  Neither code nor explicit exits and terminates for function printf_va_3,
+  generating default clauses. See -generated-spec-* options for more info.
+[wp] Warning: Missing RTE guards
+[wp] imex_mac_v3.c:531: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:572: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/stdlib.h:628: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (\freeable(p))
+[wp] FRAMAC_SHARE/libc/stdlib.h:634: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (freed: \allocable(\at(p,wp:pre)))
+[wp] imex_mac_v3.c:571: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:571: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/stdlib.h:614: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (allocation: \fresh{Old, Here}(\at(\result,wp:post),\at(size,wp:pre)))
+[wp] FRAMAC_SHARE/libc/stdlib.h:615: Warning: \aligned not yet implemented
+[wp] imex_mac_v3.c:569: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:583: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:583: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/math.h:1470: Warning: 
+  Builtin pow(float64,float64) not defined
+[wp] imex_mac_v3.c:576: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:568: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:561: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:560: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:559: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:553: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:553: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:553: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:552: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:552: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:552: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:552: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:541: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:529: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:520: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:509: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:507: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:506: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:506: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:505: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:505: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:504: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:504: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] Computing [100 goals...]
+[wp] imex_mac_v3.c:256: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:256: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:256: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:256: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:206: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:206: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:202: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:201: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:200: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:199: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] Computing [200 goals...]
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:298: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:296: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:294: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:293: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:290: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:287: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:284: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:279: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:277: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:277: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:274: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:273: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:272: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:271: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] Computing [300 goals...]
+[wp] imex_mac_v3.c:324: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:323: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:407: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:407: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:407: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:407: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:407: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:402: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:396: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:394: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:392: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:391: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:388: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:385: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:383: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:381: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:379: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:379: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:376: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:374: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:367: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:366: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:362: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:361: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:360: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:359: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:358: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] Computing [400 goals...]
+[wp] imex_mac_v3.c:433: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:433: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:431: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:428: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:427: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] Computing [500 goals...]
+[wp] imex_mac_v3.c:492: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:492: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:491: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:491: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:486: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:484: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:479: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:474: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:471: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:465: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:465: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:458: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:457: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:450: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] 566 goals scheduled
+[wp] [Timeout] typed_ref_lemma_round_div_bound (Alt-Ergo)
+[wp] [Timeout] typed_ref_lemma_round_mul_bound (Alt-Ergo)
+[wp] [Timeout] typed_ref_lemma_sterbenz (Alt-Ergo)
+[wp] [Timeout] typed_ref_lemma_sterbenz_neg (Qed 0.83ms) (Alt-Ergo)
+[wp] [Timeout] typed_ref_main_terminates_part2 (Qed 46ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_terminates_part3 (Qed 78ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_terminates_part4 (Qed 103ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_terminates_part5 (Qed 96ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_terminates_part6 (Qed 103ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_terminates_part7 (Qed 307ms) (Alt-Ergo) (Stronger, 20 warnings)
+[wp] [Timeout] typed_ref_main_terminates_part8 (Qed 328ms) (Alt-Ergo) (Stronger, 20 warnings)
+[wp] [Timeout] typed_ref_main_terminates_part9 (Qed 322ms) (Alt-Ergo) (Stronger, 20 warnings)
+[wp] [Timeout] typed_ref_main_call_sin_requires_finite_arg (Qed 94ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_call_cos_requires_finite_arg (Qed 104ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_call_fabs_requires_finite_arg (Qed 140ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_call_fabs_3_requires_finite_arg (Qed 146ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_call_printf_va_1_requires (Qed 134ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_call_printf_va_2_requires (Qed 137ms) (Alt-Ergo) (Stronger, 9 warnings)
+[wp] [Timeout] typed_ref_main_call_free_requires_freeable (Qed 205ms) (Alt-Ergo) (Degenerated, 11 warnings)
+[wp] [Timeout] typed_ref_main_call_free_2_requires_freeable (Qed 263ms) (Alt-Ergo) (Degenerated, 14 warnings)
+[wp] [Timeout] typed_ref_main_call_free_3_requires_freeable (Qed 229ms) (Alt-Ergo) (Degenerated, 15 warnings)
+[wp] [Timeout] typed_ref_main_call_free_4_requires_freeable (Qed 230ms) (Alt-Ergo) (Degenerated, 16 warnings)
+[wp] [Timeout] typed_ref_main_call_free_5_requires_freeable (Qed 258ms) (Alt-Ergo) (Degenerated, 17 warnings)
+[wp] [Timeout] typed_ref_main_call_free_6_requires_freeable (Qed 281ms) (Alt-Ergo) (Degenerated, 18 warnings)
+[wp] [Timeout] typed_ref_main_call_free_7_requires_freeable (Qed 242ms) (Alt-Ergo) (Degenerated, 19 warnings)
+[wp] [Timeout] typed_ref_main_call_sin_5_requires_finite_arg (Qed 301ms) (Alt-Ergo) (Stronger, 20 warnings)
+[wp] [Timeout] typed_ref_main_call_sin_6_requires_finite_arg (Qed 369ms) (Alt-Ergo) (Stronger, 20 warnings)
+[wp] [Timeout] typed_ref_main_call_implicit_diffusion_cg_aniso_requires (Qed 324ms) (Alt-Ergo) (Stronger, 21 warnings)
+[wp] [Timeout] typed_ref_main_call_implicit_diffusion_cg_aniso_requires_2 (Qed 324ms) (Alt-Ergo) (Stronger, 21 warnings)
+[wp] [Timeout] typed_ref_main_call_implicit_diffusion_cg_aniso_requires_3 (Qed 372ms) (Alt-Ergo) (Stronger, 21 warnings)
+[wp] [Timeout] typed_ref_main_call_memcpy_requires_valid_dest (Qed 335ms) (Alt-Ergo) (Stronger, 23 warnings)
+[wp] [Timeout] typed_ref_main_call_memcpy_requires_valid_src (Qed 327ms) (Alt-Ergo) (Stronger, 23 warnings)
+[wp] [Timeout] typed_ref_main_call_memcpy_requires_separation (Qed 351ms) (Alt-Ergo) (Stronger, 23 warnings)
+[wp] [Timeout] typed_ref_main_call_free_8_requires_freeable (Qed 363ms) (Alt-Ergo) (Degenerated, 25 warnings)
+[wp] [Timeout] typed_ref_main_call_sin_7_requires_finite_arg (Qed 352ms) (Alt-Ergo) (Stronger, 20 warnings)
+[wp] [Timeout] typed_ref_main_call_pow_requires_finite_logic_res (Qed 436ms) (Alt-Ergo) (Stronger, 21 warnings)
+[wp] [Timeout] typed_ref_main_call_fabs_5_requires_finite_arg (Qed 390ms) (Alt-Ergo) (Stronger, 21 warnings)
+[wp] [Timeout] typed_ref_main_call_printf_va_3_requires (Qed 409ms) (Alt-Ergo) (Stronger, 21 warnings)
+[wp] [Timeout] typed_ref_main_call_free_9_requires_freeable (Qed 442ms) (Alt-Ergo) (Degenerated, 23 warnings)
+[wp] [Timeout] typed_ref_main_call_free_10_requires_freeable (Qed 414ms) (Alt-Ergo) (Degenerated, 24 warnings)
+[wp] [Timeout] typed_ref_enforce_gauge_ensures_gauge (Qed 10ms) (Alt-Ergo)
+[wp] [Unknown] typed_ref_implicit_diffusion_cg_assigns_normal_part02 (Qed 6ms) (Gappa) (Stronger, 3 warnings)
+[wp] [Unknown] typed_ref_implicit_diffusion_cg_assigns_normal_part04 (Qed 8ms) (Gappa) (Stronger, 4 warnings)
+[wp] [Unknown] typed_ref_implicit_diffusion_cg_assigns_normal_part06 (Qed 10ms) (Gappa) (Stronger, 5 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part08 (Qed 11ms) (Gappa) (Stronger, 6 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part10 (Qed 14ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part11 (Qed 20ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part13 (Qed 23ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part19 (Qed 48ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part20 (Qed 60ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part25 (Qed 227ms) (Alt-Ergo) (Stronger, 11 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part26 (Qed 251ms) (Alt-Ergo) (Stronger, 12 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part27 (Qed 200ms) (Alt-Ergo) (Stronger, 13 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_normal_part28 (Qed 200ms) (Alt-Ergo) (Stronger, 14 warnings)
+[wp] [Unknown] typed_ref_implicit_diffusion_cg_assigns_exit_part02 (Qed 7ms) (Gappa) (Stronger, 3 warnings)
+[wp] [Unknown] typed_ref_implicit_diffusion_cg_assigns_exit_part04 (Qed 8ms) (Gappa) (Stronger, 4 warnings)
+[wp] [Unknown] typed_ref_implicit_diffusion_cg_assigns_exit_part06 (Qed 9ms) (Gappa) (Stronger, 5 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part08 (Qed 11ms) (Gappa) (Stronger, 6 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part10 (Qed 13ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part11 (Qed 21ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part13 (Qed 26ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part19 (Qed 51ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part20 (Qed 72ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part29 (Qed 135ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part35 (Qed 163ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part37 (Qed 195ms) (Alt-Ergo) (Stronger, 11 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part38 (Qed 195ms) (Alt-Ergo) (Stronger, 12 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_assigns_exit_part39 (Qed 197ms) (Alt-Ergo) (Stronger, 13 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_memcpy_requires_valid_dest (Qed 13ms) (Gappa) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_memcpy_requires_valid_src (Qed 14ms) (Gappa) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_memcpy_requires_separation (Qed 15ms) (Gappa) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_laplacian_requires (Qed 18ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_laplacian_requires_3 (Qed 18ms) (Gappa) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_sqrt_requires_finite_arg (Qed 43ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_sqrt_requires_arg_positive (Qed 44ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_laplacian_2_requires_2 (Qed 69ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_laplacian_2_requires_3 (Qed 79ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_fabs_requires_finite_arg (Qed 80ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_sqrt_2_requires_finite_arg (Qed 147ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_sqrt_2_requires_arg_positive (Qed 145ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_free_requires_freeable (Qed 193ms) (Alt-Ergo) (Degenerated, 10 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_free_2_requires_freeable (Qed 198ms) (Alt-Ergo) (Degenerated, 13 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_free_3_requires_freeable (Qed 189ms) (Alt-Ergo) (Degenerated, 14 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_call_free_4_requires_freeable (Qed 231ms) (Alt-Ergo) (Degenerated, 15 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part2 (Qed 27ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part3 (Qed 33ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part4 (Qed 46ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part5 (Qed 64ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part6 (Qed 74ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part7 (Qed 83ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part8 (Qed 116ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part9 (Qed 94ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part02 (Qed 7ms) (Alt-Ergo) (Stronger, 3 warnings)

@@ -1,0 +1,148 @@
+[kernel] Parsing imex_mac_v3.c (with preprocessing)
+[kernel:parser:decimal-float] imex_mac_v3.c:203: Warning: 
+  Floating-point constant 1e-13 is not represented exactly. Will use 0x1.c25c268497682p-44.
+  (warn-once: no further messages from category 'parser:decimal-float' will be emitted)
+[wp] Running WP plugin...
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Neither code nor explicit exits and terminates for function malloc,
+  generating default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/stdlib.h:642: Warning: 
+  Neither code nor explicit exits and terminates for function free, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1414: Warning: 
+  Neither code nor explicit exits and terminates for function fabs, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/math.h:1529: Warning: 
+  Neither code nor explicit exits and terminates for function sqrt, generating
+  default clauses. See -generated-spec-* options for more info.
+[kernel:annot:missing-spec] FRAMAC_SHARE/libc/string.h:137: Warning: 
+  Neither code nor explicit exits and terminates for function memcpy,
+  generating default clauses. See -generated-spec-* options for more info.
+[wp] Warning: Missing RTE guards
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/stdlib.h:628: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (\freeable(p))
+[wp] FRAMAC_SHARE/libc/stdlib.h:634: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (freed: \allocable(\at(p,wp:pre)))
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:302: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:298: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:296: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:294: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:293: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:290: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:287: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:284: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:279: Warning: 
+  Missing assigns clause (assigns 'everything' instead)
+[wp] imex_mac_v3.c:277: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] imex_mac_v3.c:277: Warning: 
+  Cast with incompatible pointers types (source: float64*) (target: sint8*)
+[wp] FRAMAC_SHARE/libc/stdlib.h:614: Warning: 
+  Allocation, initialization and danglingness not yet implemented
+  (allocation: \fresh{Old, Here}(\at(\result,wp:post),\at(size,wp:pre)))
+[wp] FRAMAC_SHARE/libc/stdlib.h:615: Warning: \aligned not yet implemented
+[wp] imex_mac_v3.c:274: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:273: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:272: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] imex_mac_v3.c:271: Warning: 
+  Cast with incompatible pointers types (source: sint8*) (target: float64*)
+[wp] 96 goals scheduled
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part2 (Qed 25ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part3 (Qed 36ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part4 (Qed 43ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part5 (Qed 71ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part6 (Qed 92ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part7 (Qed 75ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part8 (Qed 85ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_terminates_part9 (Qed 107ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part02 (Qed 6ms) (Alt-Ergo) (Stronger, 3 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part04 (Qed 9ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part06 (Qed 9ms) (Alt-Ergo) (Stronger, 5 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part08 (Qed 11ms) (Alt-Ergo) (Stronger, 6 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part10 (Qed 13ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part11 (Qed 24ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part13 (Qed 28ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part16 (Qed 30ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part19 (Qed 41ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part20 (Qed 55ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part23 (Qed 72ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part24 (Qed 71ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part25 (Qed 183ms) (Alt-Ergo) (Stronger, 11 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part26 (Qed 194ms) (Alt-Ergo) (Stronger, 12 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part27 (Qed 172ms) (Alt-Ergo) (Stronger, 13 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_normal_part28 (Qed 164ms) (Alt-Ergo) (Stronger, 14 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part02 (Qed 6ms) (Alt-Ergo) (Stronger, 3 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part04 (Qed 7ms) (Alt-Ergo) (Stronger, 4 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part06 (Qed 8ms) (Alt-Ergo) (Stronger, 5 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part08 (Qed 10ms) (Alt-Ergo) (Stronger, 6 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part10 (Qed 16ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part11 (Qed 23ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part13 (Qed 21ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part16 (Qed 32ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part19 (Qed 53ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part20 (Qed 66ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part23 (Qed 70ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part24 (Qed 67ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part27 (Qed 90ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part29 (Qed 78ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part32 (Qed 97ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part35 (Qed 108ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part37 (Qed 149ms) (Alt-Ergo) (Stronger, 11 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part38 (Qed 168ms) (Alt-Ergo) (Stronger, 12 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_assigns_exit_part39 (Qed 204ms) (Alt-Ergo) (Stronger, 13 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_memcpy_requires_valid_dest (Qed 12ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_memcpy_requires_valid_src (Qed 12ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_memcpy_requires_separation (Qed 15ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_laplacian_aniso_requires (Qed 19ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_laplacian_aniso_requires_3 (Qed 14ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_sqrt_requires_finite_arg (Qed 39ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_sqrt_requires_arg_positive (Qed 41ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_laplacian_aniso_2_requires (Qed 52ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_laplacian_aniso_2_requires_2 (Qed 52ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_laplacian_aniso_2_requires_3 (Qed 51ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_fabs_requires_finite_arg (Qed 63ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_sqrt_2_requires_finite_arg (Qed 103ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_sqrt_2_requires_arg_positive (Qed 98ms) (Alt-Ergo) (Stronger, 8 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_free_requires_freeable (Qed 153ms) (Alt-Ergo) (Degenerated, 10 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_free_2_requires_freeable (Qed 208ms) (Alt-Ergo) (Degenerated, 13 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_free_3_requires_freeable (Qed 159ms) (Alt-Ergo) (Degenerated, 14 warnings)
+[wp] [Timeout] typed_ref_implicit_diffusion_cg_aniso_call_free_4_requires_freeable (Qed 163ms) (Alt-Ergo) (Degenerated, 15 warnings)
+[wp] Proved goals:   36 / 96
+  Qed:              35 (6ms-43ms-208ms)
+  Alt-Ergo 2.4.2:    1 (85ms)
+  Timeout:          60
+[wp] FRAMAC_SHARE/libc/stdlib.h:626: Warning: 
+  Memory model hypotheses for function 'malloc':
+  /*@ behavior wp_typed_ref:
+        ensures \separated(\result, &__fc_errno); */
+  extern void *malloc(size_t size);
+[wp] imex_mac_v3.c:266: Warning: 
+  Memory model hypotheses for function 'implicit_diffusion_cg_aniso':
+  /*@
+     behavior wp_typed_ref:
+       requires \separated(out + (..), &__fc_errno);
+       requires \separated(out + (0 .. N * N - 1), &__fc_errno);
+       requires \separated(x + (..), &__fc_errno);
+     */
+  static void implicit_diffusion_cg_aniso(double const *x, double *out, int N,
+                                          double h, double dt, double kx,
+                                          double ky);
